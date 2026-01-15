@@ -2,6 +2,8 @@
 
 AI-powered React component generator with live preview.
 
+> **Note:** This is a learning project created while taking the "Claude Code in Action" course. It demonstrates practical applications of AI-assisted development and Claude's capabilities in building full-stack applications.
+
 ## Prerequisites
 
 - Node.js 18+
